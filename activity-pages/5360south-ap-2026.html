@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>5360 South Musical Network — 2026 Activity › Radio Field</title>
+<link rel="icon" type="image/png" href="../SiteIcon.png" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  .activity-meta {
+    color: #bbb;
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+    line-height: 1.5;
+  }
+  .activity-thanks {
+    color: #ccc;
+    font-size: 0.92rem;
+    margin-bottom: 18px;
+  }
+  .logs-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 10px;
+  }
+  .activity-log-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    background-color: #141414;
+    border: 1px solid #2e2e2e;
+  }
+  .activity-log-table th,
+  .activity-log-table td {
+    border: 1px solid #2b2b2b;
+    padding: 9px 10px;
+    text-align: left;
+    vertical-align: top;
+    color: #e6e6e6;
+  }
+  .activity-log-table th {
+    background-color: #1c1f1d;
+    color: #2ecc71;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .activity-log-table tr:nth-child(even) {
+    background-color: #181818;
+  }
+  .activity-log-table tr:hover {
+    background-color: #202623;
+  }
+  .freq-mode-cell {
+    white-space: nowrap;
+    font-family: monospace;
+    font-size: 0.88rem;
+  }
+  .log-audio-link {
+    display: inline-block;
+    margin-top: 5px;
+    color: #4ccae0;
+    text-decoration: none;
+    font-size: 0.85rem;
+  }
+  .log-audio-link:hover {
+    text-decoration: underline;
+  }
+  .year-switcher {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .year-switcher a {
+    color: #4ccae0;
+    text-decoration: none;
+    padding: 4px 10px;
+    border: 1px solid #333;
+    border-radius: 3px;
+    background: #161616;
+    font-size: 0.9rem;
+  }
+  .year-switcher a.active-year {
+    border-color: #2ecc71;
+    color: #2ecc71;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-title">
+        <img src="../SiteIcon.png" alt="Logo" />
+        <h1>Radio Field</h1>
+      </div>
+      <nav id="dynamic-nav"></nav>
+      <div id="search-container">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search the site..."
+          autocomplete="off"
+        />
+        <div id="suggestions"></div>
+      </div>
+    </header>
+  </div>
+
+  <div class="radio-table-container" style="margin-top: 20px; padding: 0 15px;">
+    <!-- Breadcrumbs -->
+    <nav style="margin-bottom: 20px;">
+      <ol class="breadcrumb" style="background: transparent; padding-left: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 5px; color: #aaa;">
+        <li><a href="../index.html" style="color: #4ccae0; text-decoration: none;">Radio Field</a></li>
+        <li>/</li>
+        <li><a href="../milstat.html" style="color: #4ccae0; text-decoration: none;">Military Stations</a></li>
+        <li>/</li>
+        <li><a href="../russiamilstat.html" style="color: #4ccae0; text-decoration: none;">Russia</a></li>
+        <li>/</li>
+        <li><a href="../5360south.html" style="color: #4ccae0; text-decoration: none;">5360 South Musical Network</a></li>
+        <li>/</li>
+        <li style="color: #fff;">2026</li>
+      </ol>
+    </nav>
+
+    <main>
+      <article>
+        <section class="milstat-section">
+          <h2 class="milstatpagetext" style="color: #2ecc71;">5360 South Musical Network — 2026</h2>
+        </section>
+
+        <div class="year-switcher">
+          <a href="5360south-ap-2025.html">2025</a>
+          <a href="5360south-ap-2026.html" class="active-year">2026</a>
+        </div>
+
+        <div class="activity-meta">
+          <strong>Date / Time (UTC) / Frequency and Modulation / Callsign(s) / Key Group / Latin transcript / Cyrillic transcript / Comments</strong>
+        </div>
+
+        <p class="activity-thanks">
+          Huge thanks for logs to: <strong>The Buzzer Channel</strong>
+        </p>
+
+        <div class="logs-table-wrap">
+          <table class="activity-log-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Time (UTC)</th>
+                <th>Frequency and Modulation</th>
+                <th>Callsign(s)</th>
+                <th>Key Group</th>
+                <th>Latin transcript</th>
+                <th>Cyrillic transcript</th>
+                <th>Comments</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Przykładowy wiersz z logiem i nagraniem -->
+              <tr>
+                <td>14.04.2026</td>
+                <td>12:06</td>
+                <td class="freq-mode-cell">
+                  5260 kHz<br />
+                  J3E (USB)
+                </td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>
+                  FSK leaking observed on 5260 kHz.<br />
+                  Caught by The Buzzer Channel.
+                  <br />
+                  <a class="log-audio-link" href="../recordings/2026-04-14T12_06_07Z_5260.000_usb.ogg" target="_blank">
+                    <i class="fas fa-volume-up"></i> Recording (.ogg)
+                  </a>
+                </td>
+              </tr>
+              <!-- Przykładowy pusty wiersz do uzupełnienia własnymi logami -->
+              <tr>
+                <td>DD.MM.2026</td>
+                <td>HH:MM</td>
+                <td class="freq-mode-cell">
+                  5360 kHz<br />
+                  J3E (USB)
+                </td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>Caught by The Buzzer Channel.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <p>© <span id="year"></span> Radio Field</p>
+      <div class="social-links">
+        <a href="https://www.youtube.com/@thebuzzerchannel" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-icon youtube">
+          <i class="fab fa-youtube"></i>
+        </a>
+        <a href="https://discord.gg/tGHZVwdXYw" target="_blank" rel="noopener noreferrer" aria-label="Discord" class="social-icon discord">
+          <i class="fab fa-discord"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../search.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    async function loadNavigation() {
+      try {
+        const response = await fetch('../pagesincontainer.json');
+        if (!response.ok) throw new Error('Ошибка загрузки навигации');
+        const links = await response.json();
+
+        const nav = document.getElementById('dynamic-nav');
+        nav.innerHTML = links.map(link =>
+          `<a href="${link.url}">${link.title}</a>`
+        ).join(' | ');
+
+      } catch (error) {
+        console.error('Ошибка загрузки меню:', error.message);
+        document.getElementById('dynamic-nav').textContent = 'Ошибка загрузки меню';
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadNavigation();
+      if (typeof loadNews === 'function') loadNews();
+    });
+  </script>
+</body>
+</html>
