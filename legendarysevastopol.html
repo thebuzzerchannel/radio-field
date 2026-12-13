@@ -42,6 +42,28 @@
     border-radius: 2px !important;
     background-color: #0d0d0d !important;
   }
+  .station-audio-wrap {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #2a2a2a;
+    text-align: left;
+  }
+  .station-audio-download {
+    display: inline-block;
+    color: #4ccae0;
+    font-size: 13px;
+    text-decoration: none;
+    margin-bottom: 8px;
+  }
+  .station-audio-download:hover {
+    text-decoration: underline;
+  }
+  .station-audio-player {
+    width: 100%;
+    height: 36px;
+    border-radius: 4px;
+    filter: invert(90%) hue-rotate(180deg);
+  }
 </style>
 </head>
 <body>
@@ -132,11 +154,20 @@
             </table>
           </div>
 
-          <!-- Prawa kolumna: Miejsce na zdjęcie / wykres waterfall -->
+          <!-- Prawa kolumna: Miejsce na zdjęcie / wykres waterfall + odtwarzacz audio -->
           <div class="station-image-col">
             <div class="station-image-box">
               <img src="images/5364-14-03-2026.png" alt="5364 activity with a carrier on 14th March 2026." />
               <p style="color: #888; font-size: 12px; margin-top: 10px; margin-bottom: 0;">5364 activity with a carrier on 14th March 2026.</p>
+
+              <div class="station-audio-wrap">
+                <a href="recordings/5364-sample.ogg" download class="station-audio-download">Download audio sample</a>
+                <audio class="station-audio-player" controls preload="metadata">
+                  <source src="recordings/5364-sample.ogg" type="audio/ogg" />
+                  <source src="recordings/5364-sample.mp3" type="audio/mpeg" />
+                  Your browser does not support the audio element.
+                </audio>
+              </div>
             </div>
           </div>
 
