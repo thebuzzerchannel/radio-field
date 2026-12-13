@@ -8,39 +8,39 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 <link rel="stylesheet" href="styles.css" />
 <style>
-  /* Układ dwukolumnowy i dopasowanie obrazka bez ucinania detali */
+  /* Umieszczone po styles.css, aby nadpisać ewentualne reguły z pliku zewnętrznego */
   .station-layout {
-    display: flex;
-    gap: 30px;
-    margin-top: 20px;
-    align-items: flex-start;
-    flex-wrap: wrap;
+    display: flex !important;
+    gap: 30px !important;
+    margin-top: 20px !important;
+    align-items: flex-start !important;
+    flex-wrap: wrap !important;
   }
   .station-table-col {
-    flex: 1.4;
-    min-width: 300px;
+    flex: 1.4 1 300px !important;
+    min-width: 300px !important;
   }
   .station-image-col {
-    flex: 1;
-    min-width: 280px;
+    flex: 1 1 280px !important;
+    min-width: 280px !important;
   }
   .station-image-box {
-    background-color: #161616;
-    border: 1px solid #333;
-    padding: 15px;
-    text-align: center;
-    border-radius: 4px;
+    background-color: #161616 !important;
+    border: 1px solid #333 !important;
+    padding: 15px !important;
+    text-align: center !important;
+    border-radius: 4px !important;
   }
   .station-image-box img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    max-height: 420px;
-    object-fit: contain;
-    margin: 0 auto;
-    border-radius: 2px;
-    background-color: #0d0d0d;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 450px !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
+    border-radius: 2px !important;
+    background-color: #0d0d0d !important;
   }
 </style>
 </head>
